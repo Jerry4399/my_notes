@@ -10,3 +10,25 @@
 执行 git commit - m "输入本次提交的文字说明" 
 4.文件改动
 输入 git diff 可以查看改动在哪，看完按 q 退出。
+5.文件移出暂存区
+前置条件： git add  文件名
+执行： git restore --staged 文件名  执行之后，文件就不在暂存区，重新回到工作目录（提交文件只会提交在暂存区的文件）
+6.文件删除和恢复.
+对于已删除的文件，在gitbash可以执行 git  restore  "文件名"
+7.在bash终端修改文件名
+git mv  "原文件名" "新文件名" 
+8.将修改文件名这个操作记录下来
+git commit -m "changed the file name of exis to test"
+9.回顾之前的所有提交记录
+git log 
+如果想要更简洁的 就 git log --oneline
+10.返回重新提交（修改提交中的说明内容）
+git commit -m "新的说明内容" --amend 
+输入 git log -p 可以查看具体修改的内容
+11.回到某个提交的版本
+git reset 版本号 （这个通过 git log --oneline 命令可以查看）
+12.创建新分支 （一般主分支是main）
+git branch 新分支名
+创建之后查看所有分支，执行 git branch， * 在哪就表示当前在哪个分支
+13.切换分支
+git switch  分支名
