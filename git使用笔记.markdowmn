@@ -39,4 +39,17 @@ git switch  分支名
 git merge -m "说明要合并分支" 分支名（需要把那个分支合并到主分支就写哪个分支名）
 15.删除分支
 git btanch -d 分支名
-
+16.冲突
+当分支和主分支都修改提交之后，合并分支的时候就会报错，出现冲突
+这个时候可以在本地文件中查看需要保留哪部分，对应删除不要的，然后重新合并就可以 
+17.使用github来托管git
+第一步： 在 github上新建一个仓库，新建之后，复制仓库的地址 https://github.com/Jerry4399/my_notes.git
+第二步： 在gitbash中 执行命令，跟github建立一个远程连接
+命令：git remote add origin https://github.com/Jerry4399/my_notes.git
+第三步：回到github新建仓库的网页，继续执行 …or push an existing repository from the command line 下面的命令
+git push -u origin main --这个命令表示把本地仓库的所有内容推送到云端仓库的主分支 （也可以将所有分支都推送到仓库 ： git push --all）
+第四步： 回到github 点击一下仓库名就可以看到 推送的内容了
+18.如何把github上的修改同步会本地
+git fetch 命令 会把github上修改的记录下载出来查看
+git merge 可以把本地和远程的内容合并 
+或者直接输入 git pull ，这个是 git fetch 和git merge 两个操作和合二为一
